@@ -1,0 +1,9 @@
+/target
+/data
+*.pem
+.env
+.env.local
+.DS_Store
+*.swp
+.idea/
+.vscode/
